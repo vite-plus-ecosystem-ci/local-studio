@@ -704,12 +704,10 @@ export const make = Effect.gen(function* () {
   const execute: GitHubCli["Service"]["execute"] = Effect.fn("GitHubCli.execute")(
     function* (input) {
       const [command, action] = input.args;
-      if (
-        !(
-          (command === "pr" && (action === "list" || action === "view")) ||
-          (command === "repo" && action === "view")
-        )
-      )
+      if (!(
+        (command === "pr" && (action === "list" || action === "view")) ||
+        (command === "repo" && action === "view")
+      ))
         return yield* executeRaw(input);
       const credential = yield* PinnedGitHubCredential;
       if (credential !== null && !targetsVerifiedHost(input.args, credential.host))
