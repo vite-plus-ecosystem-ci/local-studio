@@ -49,8 +49,8 @@ catalog:
   lightningcss: 1.33.0
   tailwindcss: 4.3.3
   typescript: 7.0.2
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
-  vite-plus: 0.0.0-commit.4593ae4099ec3a3aa0f39a8dfe61b0aac0322f91
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
+  vite-plus: 0.0.0-commit.660affa53ce654d80433532ab9db25b11ada150f
   yaml: ^2.9.0
   vitest: 5.1.2
 
@@ -168,6 +168,15 @@ minimumReleaseAgeExclude:
   - expo-application@58.0.3
   - expo-eas-client@58.0.2
   - expo-image-loader@58.0.3
+  - "@tsrs/darwin-arm64@7.1.0-rc.5"
+  - "@tsrs/darwin-x64@7.1.0-rc.5"
+  - "@tsrs/linux-arm64-gnu@7.1.0-rc.5"
+  - "@tsrs/linux-arm64-musl@7.1.0-rc.5"
+  - "@tsrs/linux-x64-gnu@7.1.0-rc.5"
+  - "@tsrs/linux-x64-musl@7.1.0-rc.5"
+  - "@tsrs/win32-arm64@7.1.0-rc.5"
+  - "@tsrs/win32-x64@7.1.0-rc.5"
+  - tsrs@7.1.0-rc.5
 
 overrides:
   "xml2js": "0.5.0"
